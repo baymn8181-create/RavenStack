@@ -119,13 +119,13 @@ Challenges found:
 - **Download Interactive Dashboard (.pbix):** [Download from Releases](https://github.com/baymn8181-create/Raven-Stack/releases/latest)
 
 ### Page 1 — Executive Overview
-![Page 1](page1.png)
+![Page 1](raven1.png)
 
 ### Page 2 — Cohort & Plan Retention
-![Page 2](page2.png)
+![Page 2](raven2.png)
 
 ### Page 3 — Churn Drivers & Win-Back
-![Page 3](page3.png)
+![Page 3](raven3.png)
 
 ## 8. Repository Structure
 Raven-Stack/
