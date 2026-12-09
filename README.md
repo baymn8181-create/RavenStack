@@ -7,7 +7,7 @@
 > The same dataset gives a churn rate of 22%, 62%, 70% or 0%, depending on the definition.
 > This project establishes which number reflects revenue, corrects the MRR figure, and tests the common retention theories without overstating the results.
 
-![Dashboard overview](page1.png)
+
 
 ## 1. Executive Summary and Business Problem
 
