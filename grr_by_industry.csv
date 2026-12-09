@@ -1,0 +1,6 @@
+industry,accounts,MRR_start,MRR_churned,GRR_%,GRR_CI,NRR_proxy_%,read_it?
+Cybersecurity,34,213660,17089,92.0,"[84.6, 97.9]",118.4,yes
+DevTools,46,309187,30486,90.1,"[81.8, 95.8]",110.0,yes
+EdTech,24,96399,12550,87.0,"[67.1, 99.5]",116.2,NO (n<30)
+FinTech,47,319878,16481,94.8,"[89.2, 99.1]",128.4,yes
+HealthTech,39,322989,16952,94.8,"[89.5, 98.8]",118.2,yes

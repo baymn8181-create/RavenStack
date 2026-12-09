@@ -1,0 +1,6 @@
+referral_source,trial_cohort,converted_90,conv_%,CI95,median_ttc_days
+ads,13,12,92.3,"[67, 99]",15.5
+event,18,14,77.8,"[55, 91]",21.0
+organic,22,21,95.5,"[78, 99]",9.0
+other,19,15,78.9,"[57, 91]",33.0
+partner,17,16,94.1,"[73, 99]",41.5

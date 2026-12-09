@@ -1,0 +1,1498 @@
+C:\Users\OVER CLOCK\Downloads\project 2 data_analysis\project2_fixed.py:3643: RuntimeWarning: Mean of empty slice
+  avg_beta_error_rate_pct=("beta_error_rate_pct", lambda s: np.nanmean(s)),
+<class 'pandas.DataFrame'>
+RangeIndex: 500 entries, 0 to 499
+Data columns (total 10 columns):
+ #   Column           Non-Null Count  Dtype         
+---  ------           --------------  -----         
+ 0   account_id       500 non-null    str           
+ 1   account_name     500 non-null    str           
+ 2   industry         500 non-null    str           
+ 3   country          500 non-null    str           
+ 4   signup_date      500 non-null    datetime64[us]
+ 5   referral_source  500 non-null    str           
+ 6   plan_tier        500 non-null    str           
+ 7   seats            500 non-null    int64         
+ 8   is_trial         500 non-null    bool          
+ 9   churn_flag       500 non-null    bool          
+dtypes: bool(2), datetime64[us](1), int64(1), str(6)
+memory usage: 32.4 KB
+None
+##################################################
+<class 'pandas.DataFrame'>
+RangeIndex: 5000 entries, 0 to 4999
+Data columns (total 14 columns):
+ #   Column             Non-Null Count  Dtype         
+---  ------             --------------  -----         
+ 0   subscription_id    5000 non-null   str           
+ 1   account_id         5000 non-null   str           
+ 2   start_date         5000 non-null   datetime64[us]
+ 3   end_date           486 non-null    datetime64[us]
+ 4   plan_tier          5000 non-null   str           
+ 5   seats              5000 non-null   int64         
+ 6   mrr_amount         5000 non-null   int64         
+ 7   arr_amount         5000 non-null   int64         
+ 8   is_trial           5000 non-null   bool          
+ 9   upgrade_flag       5000 non-null   bool          
+ 10  downgrade_flag     5000 non-null   bool          
+ 11  churn_flag         5000 non-null   bool          
+ 12  billing_frequency  5000 non-null   str           
+ 13  auto_renew_flag    5000 non-null   bool          
+dtypes: bool(5), datetime64[us](2), int64(3), str(4)
+memory usage: 376.1 KB
+None
+##################################################
+<class 'pandas.DataFrame'>
+RangeIndex: 2000 entries, 0 to 1999
+Data columns (total 9 columns):
+ #   Column                       Non-Null Count  Dtype         
+---  ------                       --------------  -----         
+ 0   ticket_id                    2000 non-null   str           
+ 1   account_id                   2000 non-null   str           
+ 2   submitted_at                 2000 non-null   datetime64[us]
+ 3   closed_at                    2000 non-null   datetime64[us]
+ 4   resolution_time_hours        2000 non-null   int64         
+ 5   priority                     2000 non-null   str           
+ 6   first_response_time_minutes  2000 non-null   int64         
+ 7   satisfaction_score           1175 non-null   float64       
+ 8   escalation_flag              2000 non-null   bool          
+dtypes: bool(1), datetime64[us](2), float64(1), int64(2), str(3)
+memory usage: 127.1 KB
+None
+##################################################
+<class 'pandas.DataFrame'>
+RangeIndex: 25000 entries, 0 to 24999
+Data columns (total 8 columns):
+ #   Column               Non-Null Count  Dtype         
+---  ------               --------------  -----         
+ 0   usage_id             25000 non-null  str           
+ 1   subscription_id      25000 non-null  str           
+ 2   usage_date           25000 non-null  datetime64[us]
+ 3   feature_name         25000 non-null  str           
+ 4   usage_count          25000 non-null  int64         
+ 5   usage_duration_secs  25000 non-null  int64         
+ 6   error_count          25000 non-null  int64         
+ 7   is_beta_feature      25000 non-null  bool          
+dtypes: bool(1), datetime64[us](1), int64(3), str(3)
+memory usage: 1.4 MB
+None
+##################################################
+<class 'pandas.DataFrame'>
+RangeIndex: 600 entries, 0 to 599
+Data columns (total 9 columns):
+ #   Column                    Non-Null Count  Dtype         
+---  ------                    --------------  -----         
+ 0   churn_event_id            600 non-null    str           
+ 1   account_id                600 non-null    str           
+ 2   churn_date                600 non-null    datetime64[us]
+ 3   reason_code               600 non-null    str           
+ 4   refund_amount_usd         600 non-null    float64       
+ 5   preceding_upgrade_flag    600 non-null    bool          
+ 6   preceding_downgrade_flag  600 non-null    bool          
+ 7   is_reactivation           600 non-null    bool          
+ 8   feedback_text             452 non-null    str           
+dtypes: bool(3), datetime64[us](1), float64(1), str(4)
+memory usage: 30.0 KB
+None
+##################################################
+count     5000.000000
+mean      2267.749400
+std       3421.375348
+min          0.000000
+25%        285.000000
+50%        931.000000
+75%       2786.000000
+max      33830.000000
+Name: mrr_amount, dtype: float64
+Coefficient of Variation (CV): 150.87%
+Mode: 0
+Outliers Count: 471
+Outliers Percentage: 9.42%
+##################################################
+count      5000.000000
+mean      27212.992800
+std       41056.504178
+min           0.000000
+25%        3420.000000
+50%       11172.000000
+75%       33432.000000
+max      405960.000000
+Name: arr_amount, dtype: float64
+Coefficient of Variation (CV): 150.87%
+Mode: 0
+Outliers Count: 471
+Outliers Percentage: 9.42%
+##################################################
+count    5000.000000
+mean       29.852000
+std        23.089771
+min         1.000000
+25%        14.000000
+50%        24.000000
+75%        40.000000
+max       189.000000
+Name: seats, dtype: float64
+Coefficient of Variation (CV): 77.35%
+Mode: 19
+Outliers Count: 216
+Outliers Percentage: 4.32%
+##################################################
+============================================================
+NUMERICAL DIAGNOSTICS (OUTLIERS & DISTRIBUTION)
+============================================================
+
+🔹 Column: [mrr_amount]
+   • Mean: 2267.75 | Median: 931.00
+   • Outliers Count: 471 (9.42%)
+Decision: Moderate outliers (Enterprise / High-Value). Do NOT drop -> Use Median & Segment.
+
+🔹 Column: [arr_amount]
+   • Mean: 27212.99 | Median: 11172.00
+   • Outliers Count: 471 (9.42%)
+Decision: Moderate outliers (Enterprise / High-Value). Do NOT drop -> Use Median & Segment.
+
+🔹 Column: [seats]
+   • Mean: 29.85 | Median: 24.00
+   • Outliers Count: 216 (4.32%)
+Decision: Low outlier count. Natural variance -> Use Mean.
+##################################################
+============================================================
+🏷️ MODE & DOMINANCE DIAGNOSTICS (NUMERICAL & CATEGORICAL)
+============================================================
+
+🔹 Column: [plan_tier]
+   • Top Value (Mode): 'Enterprise' (34.5%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [billing_frequency]
+   • Top Value (Mode): 'monthly' (50.8%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [seats]
+   • Top Value (Mode): '19' (3.3%)
+Decision: Class Imbalance (< 5%). Significant business flag (e.g., Churn/Downgrade).
+
+🔹 Column: [auto_renew_flag]
+   • Top Value (Mode): 'True' (80.1%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [mrr_amount]
+   • Top Value (Mode): '0' (15.6%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [arr_amount]
+   • Top Value (Mode): '0' (15.6%)
+Decision: Balanced distribution -> Retain column.
+##################################################
+
+plan_tier
+            Count  Percentage
+plan_tier                    
+Enterprise   1723       34.46
+Pro          1675       33.50
+Basic        1602       32.04
+
+billing_frequency
+                   Count  Percentage
+billing_frequency                   
+monthly             2539       50.78
+annual              2461       49.22
+##################################################
+is_trial
+False    84.44
+True     15.56
+Name: proportion, dtype: float64
+##################################################
+upgrade_flag
+False    89.42
+True     10.58
+Name: proportion, dtype: float64
+##################################################
+downgrade_flag
+False    95.64
+True      4.36
+Name: proportion, dtype: float64
+##################################################
+churn_flag
+False    90.28
+True      9.72
+Name: proportion, dtype: float64
+##################################################
+auto_renew_flag
+True     80.1
+False    19.9
+Name: proportion, dtype: float64
+Start Date Min: 2023-01-09 00:00:00
+Start Date Max: 2024-12-31 00:00:00
+End Date Min: 2023-04-05 00:00:00
+End Date Max: 2024-12-31 00:00:00
+##################################################
+Are all ARR values exactly MRR * 12? True
+##################################################
+##################################################
+Revenue Summary (mrr_amount) per Plan Tier
+            count  median         mean  min    max
+plan_tier                                         
+Basic        1602   380.0   474.679775    0   3097
+Enterprise   1723  3781.0  4917.713871    0  33830
+Pro          1675   980.0  1256.769552    0   9261
+Number of 'Enterprise' customers with zero revenue: 273
+
+==================================================
+
+Number of 'Enterprise' customers with revenue below the tier median (3,781.00): 828 customers
+These are the overlapping or anomalous cases that need data source review.
+##################################################
+Revenue Summary (arr_amount) per Plan Tier
+            count   median          mean  min     max
+plan_tier                                            
+Basic        1602   4560.0   5696.157303    0   37164
+Enterprise   1723  45372.0  59012.566454    0  405960
+Pro          1675  11760.0  15081.234627    0  111132
+Number of 'Enterprise' customers with zero revenue: 273
+
+==================================================
+
+Number of 'Enterprise' customers with revenue below the tier median (45,372.00): 828 customers
+These are the overlapping or anomalous cases that need data source review.
+##################################################
+--- Data Split Summary (mrr_amount) ---
+Total Original Rows: 5000
+Trials / Zero-Revenue Count: 778
+Active / Paying Customers Count: 4222
+=============================================
+##################################################
+--- Data Split Summary (arr_amount) ---
+Total Original Rows: 5000
+Trials / Zero-Revenue Count: 778
+Active / Paying Customers Count: 4222
+=============================================
+##################################################
+--- Segmentation Results (computed_segment) ---
+computed_segment
+Growth-Mid      2765
+Standard-Low    1086
+High-Value       371
+Name: count, dtype: int64
+=============================================
+##################################################
+--- Segmentation Results (arr_segment) ---
+arr_segment
+Growth-Mid      2765
+Standard-Low    1086
+High-Value       371
+Name: count, dtype: int64
+=============================================
+##################################################
+count    500.000000
+mean      20.560000
+std       21.044718
+min        1.000000
+25%        5.000000
+50%       15.000000
+75%       28.000000
+max      163.000000
+Name: seats, dtype: float64
+Coefficient of Variation (CV): 102.36%
+Mode: 1
+Outliers Count: 25
+Outliers Percentage: 5.00%
+##################################################
+============================================================
+NUMERICAL DIAGNOSTICS (OUTLIERS & DISTRIBUTION)
+============================================================
+
+🔹 Column: [seats]
+   • Mean: 20.56 | Median: 15.00
+   • Outliers Count: 25 (5.00%)
+Decision: Moderate outliers (Enterprise / High-Value). Do NOT drop -> Use Median & Segment.
+##################################################
+
+plan_tier
+            Count  Percentage
+plan_tier                    
+Pro           178        35.6
+Basic         168        33.6
+Enterprise    154        30.8
+
+industry
+               Count  Percentage
+industry                        
+DevTools         113        22.6
+FinTech          112        22.4
+Cybersecurity    100        20.0
+HealthTech        96        19.2
+EdTech            79        15.8
+
+country
+         Count  Percentage
+country                   
+US         291        58.2
+UK          58        11.6
+IN          49         9.8
+AU          32         6.4
+DE          25         5.0
+CA          23         4.6
+FR          22         4.4
+
+referral_source
+                 Count  Percentage
+referral_source                   
+organic            114        22.8
+other              103        20.6
+ads                 98        19.6
+event               96        19.2
+partner             89        17.8
+##################################################
+is_trial
+False    80.6
+True     19.4
+Name: proportion, dtype: float64
+##################################################
+churn_flag
+False    78.0
+True     22.0
+Name: proportion, dtype: float64
+##################################################
+============================================================
+🏷️ MODE & DOMINANCE DIAGNOSTICS (NUMERICAL & CATEGORICAL)
+============================================================
+
+🔹 Column: [plan_tier]
+   • Top Value (Mode): 'Pro' (35.6%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [industry]
+   • Top Value (Mode): 'DevTools' (22.6%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [country]
+   • Top Value (Mode): 'US' (58.2%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [referral_source]
+   • Top Value (Mode): 'organic' (22.8%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [seats]
+   • Top Value (Mode): '1' (7.4%)
+Decision: Balanced distribution -> Retain column.
+##################################################
+##################################################
+Summary (seats) per Plan Tier
+            count  median       mean  min  max
+plan_tier                                     
+Basic         168    15.0  22.005952    1  148
+Enterprise    154    13.0  19.688312    1  163
+Pro           178    16.0  19.949438    1  105
+Number of 'Enterprise' customers with zero seats: 0
+
+==================================================
+
+Number of 'Enterprise' customers with seats below the tier median (13.00): 74 customers
+These are the overlapping or anomalous cases that need data source review.
+##################################################
+--- Account Seats Split Summary (seats) ---
+Total Original Rows: 500
+Zero-Seat Accounts Count: 0
+Active / Populated Accounts Count: 500
+=============================================
+##################################################
+--- Segmentation Results (seats_segment) ---
+seats_segment
+Growth-Mid      349
+Standard-Low    126
+High-Value       25
+Name: count, dtype: int64
+=============================================
+##################################################
+Total Rows in df5: 600
+Rows with Actual Refunds (> 0): 142
+Rows with No Refund (0): 458
+==================================================
+count    142.000000
+mean      60.931338
+std       60.680446
+min        1.550000
+25%       17.360000
+50%       43.915000
+75%       84.547500
+max      392.920000
+Name: refund_amount_usd, dtype: float64
+--------------------------------------------------
+Coefficient of Variation (CV): 99.59%
+Mode: 6.38
+Outliers Count: 5
+Outliers Percentage: 3.52%
+==================================================
+======================================================================
+ SMART NUMERICAL & DISTRIBUTION DIAGNOSTICS
+======================================================================
+
+🔹 Column: [refund_amount_usd]
+   • Count: 142 | Missing: 0
+   • Mean: 60.93 | Median: 43.91 | Std: 60.68
+   • Coefficient of Variation (CV): 99.59%
+   • Skewness: 2.17
+   • Outliers Count: 5 (3.52%)
+   --------------------------------------------------
+   💡 Decision: Highly Skewed Data.
+      -> Avoid Mean. Use Median as central tendency.
+      -> Do NOT drop outliers if they represent real high-value records (e.g., Enterprise).
+======================================================================
+==================================================
+==================================================
+
+reason_code
+             Count  Percentage
+reason_code                   
+support         28       19.72
+unknown         26       18.31
+budget          24       16.90
+features        24       16.90
+pricing         22       15.49
+competitor      18       12.68
+##################################################
+preceding_upgrade_flag
+False    84.507042
+True     15.492958
+Name: proportion, dtype: float64
+##################################################
+preceding_downgrade_flag
+False    92.253521
+True      7.746479
+Name: proportion, dtype: float64
+##################################################
+is_reactivation
+False    91.549296
+True      8.450704
+Name: proportion, dtype: float64
+##################################################
+============================================================
+🏷️ MODE & DOMINANCE DIAGNOSTICS (NUMERICAL & CATEGORICAL)
+============================================================
+
+🔹 Column: [reason_code]
+   • Top Value (Mode): 'support' (19.7%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [preceding_upgrade_flag]
+   • Top Value (Mode): 'False' (84.5%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [preceding_downgrade_flag]
+   • Top Value (Mode): 'False' (92.3%)
+Decision: Dominance > 90%. Column lacks variance -> Consider Dropping.
+
+🔹 Column: [is_reactivation]
+   • Top Value (Mode): 'False' (91.5%)
+Decision: Dominance > 90%. Column lacks variance -> Consider Dropping.
+==================================================
+count    2000.000000
+mean       88.480000
+std        51.531877
+min         1.000000
+25%        43.000000
+50%        88.000000
+75%       131.000000
+max       180.000000
+Name: first_response_time_minutes, dtype: float64
+Coefficient of Variation (CV): 58.24%
+Mode: 127
+Outliers Count: 0
+Outliers Percentage: 0.00%
+==================================================
+======================================================================
+ SMART NUMERICAL & DISTRIBUTION DIAGNOSTICS
+======================================================================
+
+🔹 Column: [first_response_time_minutes]
+   • Count: 2000 | Missing: 0
+   • Mean: 88.48 | Median: 88.00 | Std: 51.53
+   • Mean: 88.48 | Median: 88.00 | P90: 160.10 | Std: 51.53
+   • Coefficient of Variation (CV): 58.24%
+   • Skewness: 0.05
+   • Outliers Count: 0 (0.00%)
+   --------------------------------------------------
+   💡 Decision: Relatively Symmetric Data.
+      -> Mean and Median are close; Mean can be safely used.
+======================================================================
+==================================================
+count    2000.000000
+mean       35.861000
+std        21.138427
+min         1.000000
+25%        17.000000
+50%        35.000000
+75%        54.000000
+max        72.000000
+Name: resolution_time_hours, dtype: float64
+Coefficient of Variation (CV): 58.95%
+Mode: 5
+Outliers Count: 0
+Outliers Percentage: 0.00%
+==================================================
+======================================================================
+ SMART NUMERICAL & DISTRIBUTION DIAGNOSTICS
+======================================================================
+
+🔹 Column: [resolution_time_hours]
+   • Count: 2000 | Missing: 0
+   • Mean: 35.86 | Median: 35.00 | Std: 21.14
+   • Mean: 35.86 | Median: 35.00 | P90: 65.00 | Std: 21.14
+   • Coefficient of Variation (CV): 58.95%
+   • Skewness: 0.04
+   • Outliers Count: 0 (0.00%)
+   --------------------------------------------------
+   💡 Decision: Relatively Symmetric Data.
+      -> Mean and Median are close; Mean can be safely used.
+======================================================================
+==================================================
+   • Mode: urgent
+   • Distribution:
+priority
+urgent    25.70
+high      25.50
+medium    24.55
+low       24.25
+Name: proportion, dtype: float64
+==================================================
+   • Median: 4.0
+   • Null Percentage: 41.25%
+   • Distribution:
+satisfaction_score
+NaN    41.25
+4.0    20.25
+3.0    19.80
+5.0    18.70
+Name: proportion, dtype: float64
+==================================================
+escalation_flag
+False    95.25
+True      4.75
+Name: proportion, dtype: float64
+==================================================
+============================================================
+🏷️ MODE & DOMINANCE DIAGNOSTICS (NUMERICAL & CATEGORICAL)
+============================================================
+
+🔹 Column: [first_response_time_minutes]
+   • Top Value (Mode): '127' (1.0%)
+   💡 Decision: Continuous numerical column -> Bypassed (handled in numerical diagnostics).
+
+🔹 Column: [resolution_time_hours]
+   • Top Value (Mode): '5' (2.1%)
+   💡 Decision: Continuous numerical column -> Bypassed (handled in numerical diagnostics).
+
+🔹 Column: [priority]
+   • Top Value (Mode): 'urgent' (25.7%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [satisfaction_score]
+   • Top Value (Mode): 'nan' (41.2%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [escalation_flag]
+   • Top Value (Mode): 'False' (95.2%)
+Decision: Dominance > 95%. Column lacks variance -> Consider Dropping.
+============================================================
+============================================================
+count    25000.000000
+mean        10.021000
+std          3.143729
+min          0.000000
+25%          8.000000
+50%         10.000000
+75%         12.000000
+max         26.000000
+Name: usage_count, dtype: float64
+Coefficient of Variation (CV): 31.37%
+Mode: 10
+Outliers Count: 203
+Outliers Percentage: 0.81%
+============================================================
+count    25000.000000
+mean      3042.202880
+std       2056.544615
+min          0.000000
+25%       1350.000000
+50%       2760.000000
+75%       4400.000000
+max      12696.000000
+Name: usage_duration_secs, dtype: float64
+Coefficient of Variation (CV): 67.60%
+Mode: 3276
+Outliers Count: 145
+Outliers Percentage: 0.58%
+============================================================
+count    25000.000000
+mean         0.564280
+std          1.012595
+min          0.000000
+25%          0.000000
+50%          0.000000
+75%          1.000000
+max          8.000000
+Name: error_count, dtype: float64
+Coefficient of Variation (CV): 179.45%
+Mode: 0
+Outliers Count: 1660
+Outliers Percentage: 6.64%
+============================================================
+--- Segmentation Results (error_segment) ---
+error_segment
+Low-Error               17269
+Normal                   6071
+High-Error (Outlier)     1660
+Name: count, dtype: int64
+=============================================
+==================================================
+==================================================
+======================================================================
+ SMART NUMERICAL & DISTRIBUTION DIAGNOSTICS
+======================================================================
+
+🔹 Column: [usage_count]
+   • Count: 25000 | Missing: 0
+   • Mean: 10.02 | Median: 10.00 | P90: 14.00 | Std: 3.14
+   • Coefficient of Variation (CV): 31.37%
+   • Skewness: 0.30
+   • Outliers Count: 203 (0.81%)
+   --------------------------------------------------
+   💡 Decision: Relatively Symmetric Data.
+      -> Mean and Median are close; Mean can be safely used.
+======================================================================
+
+🔹 Column: [usage_duration_secs]
+   • Count: 25000 | Missing: 0
+   • Mean: 3042.20 | Median: 2760.00 | P90: 5900.00 | Std: 2056.54
+   • Coefficient of Variation (CV): 67.60%
+   • Skewness: 0.69
+   • Outliers Count: 145 (0.58%)
+   --------------------------------------------------
+   💡 Decision: Relatively Symmetric Data.
+      -> Mean and Median are close; Mean can be safely used.
+======================================================================
+
+🔹 Column: [error_count]
+   • Count: 25000 | Missing: 0
+   • Mean: 0.56 | Median: 0.00 | P90: 2.00 | Std: 1.01
+   • Coefficient of Variation (CV): 179.45%
+   • Skewness: 2.01
+   • Outliers Count: 1660 (6.64%)
+   --------------------------------------------------
+   🏷️ Segment-Based Breakdown (Error Tiers Analysis):
+      - [High-Error (Outlier)] -> Count: 1660.0 | Mean: 3.45 | Median: 3.00 | Range: [3.0, 8.0]
+      - [Low-Error] -> Count: 17269.0 | Mean: 0.00 | Median: 0.00 | Range: [0.0, 0.0]
+      - [Normal] -> Count: 6071.0 | Mean: 1.38 | Median: 1.00 | Range: [1.0, 2.0]
+   --------------------------------------------------
+   💡 Decision: Highly Skewed Data.
+      -> Avoid Mean. Use Median as central tendency.
+      -> Do NOT drop outliers if they represent real high-value records.
+======================================================================
+==================================================
+
+feature_name
+              Count  Percentage
+feature_name                   
+feature_12      659        2.64
+feature_32      659        2.64
+feature_6       655        2.62
+feature_17      651        2.60
+feature_34      650        2.60
+feature_26      649        2.60
+feature_36      648        2.59
+feature_31      644        2.58
+feature_20      643        2.57
+feature_24      643        2.57
+feature_38      643        2.57
+feature_11      643        2.57
+feature_2       642        2.57
+feature_15      640        2.56
+feature_29      640        2.56
+feature_37      636        2.54
+feature_22      636        2.54
+feature_33      635        2.54
+feature_10      634        2.54
+feature_39      631        2.52
+feature_30      629        2.52
+feature_1       629        2.52
+feature_4       625        2.50
+feature_9       624        2.50
+feature_28      623        2.49
+feature_16      622        2.49
+feature_40      621        2.48
+feature_7       619        2.48
+feature_25      615        2.46
+feature_13      612        2.45
+feature_27      611        2.44
+feature_14      600        2.40
+feature_3       598        2.39
+feature_8       596        2.38
+feature_21      591        2.36
+feature_19      589        2.36
+feature_18      588        2.35
+feature_35      587        2.35
+feature_5       577        2.31
+feature_23      563        2.25
+==================================================
+is_beta_feature
+False    89.824
+True     10.176
+Name: proportion, dtype: float64
+==================================================
+============================================================
+🏷️ MODE & DOMINANCE DIAGNOSTICS (NUMERICAL & CATEGORICAL)
+============================================================
+
+🔹 Column: [usage_count]
+   • Top Value (Mode): '10' (12.7%)
+   💡 Decision: Continuous numerical column -> Bypassed (handled in numerical diagnostics).
+
+🔹 Column: [usage_duration_secs]
+   • Top Value (Mode): '3276' (0.1%)
+   💡 Decision: Continuous numerical column -> Bypassed (handled in numerical diagnostics).
+
+🔹 Column: [error_count]
+   • Top Value (Mode): '0' (69.1%)
+Decision: Balanced distribution -> Retain column.
+
+🔹 Column: [feature_name]
+   • Top Value (Mode): 'feature_12' (2.6%)
+Decision: Class Imbalance (< 5%). Significant business flag (e.g., Escalation/Rare Event).
+
+🔹 Column: [is_beta_feature]
+   • Top Value (Mode): 'False' (89.8%)
+Decision: Balanced distribution -> Retain column.
+============================================================
+[load] usage rows 25000 -> 24979 (removed 21 duplicate usage_id)
+
+[1] Account-level 'churned' under 4 definitions (n=500):
+A_accounts.churn_flag      22.0%
+B_any_sub_ended            62.4%
+C_any_churn_event          70.4%
+D_no_active_sub_at_asof     0.0%
+overlap A & C: 75 | A only: 35 | C only: 277
+Subscription-level (the only definition consistent with MRR): 486 of 5000 subs ended = 9.7% of rows, 10.4% of history-MRR
+
+[2] MRR: history-sum = 11,338,747 | snapshot at 2024-12-31 = 10,159,608  (use the snapshot)
+
+ GRR / NRR-proxy by plan_tier  (window 2023-12-31 -> 2024-12-31)
+ plan_tier  accounts  MRR_start  MRR_churned  GRR_%       GRR_CI  NRR_proxy_% read_it?
+     Basic        57     425042        11495   97.3 [93.8, 99.8]        122.0      yes
+Enterprise        64     340581        44693   86.9 [79.1, 93.6]        117.2      yes
+       Pro        69     496490        37370   92.5 [87.3, 96.3]        116.7      yes
+
+ GRR / NRR-proxy by industry  (window 2023-12-31 -> 2024-12-31)
+     industry  accounts  MRR_start  MRR_churned  GRR_%       GRR_CI  NRR_proxy_%  read_it?
+Cybersecurity        34     213660        17089   92.0 [84.6, 97.9]        118.4       yes
+     DevTools        46     309187        30486   90.1 [81.8, 95.8]        110.0       yes
+       EdTech        24      96399        12550   87.0 [67.1, 99.5]        116.2 NO (n<30)
+      FinTech        47     319878        16481   94.8 [89.2, 99.1]        128.4       yes
+   HealthTech        39     322989        16952   94.8 [89.5, 98.8]        118.2       yes
+ NOTE: true NRR needs MRR deltas per subscription (not in the data). NRR_proxy counts only upgrade_flag subs started in the window by accounts that existed at window start.
+##################################################
+=== 1. DUPLICATE ACCOUNTS CHECK ===
+Duplicate account_id rows in accounts: 0
+
+=== 2. MISSING VALUES IN SUBSCRIPTIONS ===
+          null_count  null_pct
+end_date        4514     90.28
+
+=== 3. DUPLICATE SUBSCRIPTIONS CHECK ===
+Exact duplicate rows in subscriptions: 0
+Duplicate subscription_id rows: 0
+
+=== 4. UNREALISTIC MRR CHECK ===
+Null, zero, or negative MRR count: 778
+subscription_id account_id  mrr_amount start_date   end_date
+       S-51c0d1   A-659280           0 2024-11-25        NaT
+       S-79a9e1   A-3a5ad8           0 2024-12-25        NaT
+       S-428e9a   A-8ae3fc           0 2024-10-12        NaT
+       S-13939b   A-86902e           0 2023-07-21 2024-08-03
+       S-c27134   A-dec005           0 2024-03-31        NaT
+       S-2877e6   A-95b24a           0 2024-06-28        NaT
+       S-d7d398   A-fb186e           0 2024-12-28        NaT
+       S-ddad91   A-40906c           0 2024-06-21        NaT
+       S-bb1cf1   A-3a5ad8           0 2024-09-07        NaT
+       S-ad39ef   A-e40f45           0 2024-08-25        NaT
+
+=== 5. DATE LOGIC CHECK (END BEFORE START OR FUTURE) ===
+Churned subscriptions with end_date < start_date: 0
+Max observed date in subscriptions: 2024-12-31 00:00:00
+
+=== 6. ENTERPRISE x CYBERSECURITY WHALE / CONCENTRATION CHECK ===
+Total churn-account MRR in Enterprise x Cybersecurity: 233,029.00 across 35 churned accounts
+account_id  mrr_num  share_pct  cum_share_pct
+  A-118f1c    25472      10.93          10.93
+  A-f44180    19502       8.37          19.30
+  A-c37cab    19502       8.37          27.67
+  A-d27f50    18308       7.86          35.53
+  A-4814a3    17313       7.43          42.96
+  A-9badbd    11741       5.04          48.00
+  A-adc1f3     9950       4.27          52.27
+  A-80eeb6     9552       4.10          56.37
+  A-b7ef83     8955       3.84          60.21
+  A-7f29a7     8159       3.50          63.71
+##################################################
+Observed max date in data: 2024-12-31 | Active cutoff date: 2024-12-31
+Upgrade rows (True count): 529
+Churn rows (True count): 486
+
+=== 1. DESCRIPTIVE CHURN COMPARISON (LOGO & MRR) ===
+       group  accounts  churned_accounts  logo_churn_pct  total_mrr  lost_mrr  mrr_churn_pct
+Non-Upgraded       193               118           61.14    3831638    428167          11.17
+    Upgraded       307               194           63.19    7507109    750972          10.00
+
+=== 2. DAYS FROM UPGRADE TO CHURN ===
+count    155.00
+mean     156.03
+std      130.85
+min        0.00
+25%       50.00
+50%      125.00
+75%      231.50
+max      596.00
+
+=== 3. 60-DAY POST-UPGRADE CHURN ===
+Eligible accounts (>=60d post-upgrade): 240
+Churned within 60 days: 23
+60-day churn rate (%): 9.58
+
+=== 4. DAY-60 LANDMARK COMPARISON ===
+        group_at_day60  accounts  churned_after_landmark  churn_rate_pct
+Not Upgraded by Day 60       297                     171           57.58
+    Upgraded by Day 60       111                      71           63.96
+
+[5] Landmark day-60: upgraded 64.0% vs not 57.6% | diff=6.4pp CI95=[-4.2,16.9] p=0.24
+
+=== 5. SEGMENT & CONFOUNDING CHECK (SORTED BY ACCOUNTS & CHURN-ACCOUNT MRR) ===
+ plan_tier      industry  has_upgraded  accounts  churned_accounts  lost_mrr  logo_churn_pct
+     Basic    HealthTech             1        27                20     49363           74.07
+Enterprise      DevTools             1        24                20     73704           83.33
+       Pro      DevTools             1        24                16     48381           66.67
+     Basic Cybersecurity             1        23                16     62411           69.57
+       Pro Cybersecurity             1        22                15     55722           68.18
+     Basic       FinTech             1        22                 7     51836           31.82
+Enterprise       FinTech             1        22                11     31220           50.00
+       Pro       FinTech             0        21                13     53207           61.90
+     Basic      DevTools             1        21                13     29500           61.90
+Enterprise    HealthTech             1        20                14     65697           70.00
+       Pro       FinTech             1        20                 8     38753           40.00
+Enterprise Cybersecurity             1        19                14     57228           73.68
+       Pro      DevTools             0        18                13     44815           72.22
+     Basic        EdTech             1        18                10     37196           55.56
+       Pro    HealthTech             1        18                14     35373           77.78
+       Pro Cybersecurity             0        16                 9     68648           56.25
+Enterprise       FinTech             0        15                 8     58488           53.33
+     Basic      DevTools             0        15                11     33262           73.33
+       Pro        EdTech             1        14                 8     19166           57.14
+Enterprise        EdTech             1        13                 8     95422           61.54
+##################################################
+=== DATA CHECK ===
+Accounts shape: (500, 10)
+Subscriptions shape: (5000, 14)
+
+Subscriptions columns:
+['subscription_id', 'account_id', 'start_date', 'end_date', 'plan_tier', 'seats', 'mrr_amount', 'arr_amount', 'is_trial', 'upgrade_flag', 'downgrade_flag', 'churn_flag', 'billing_frequency', 'auto_renew_flag']
+
+=== MISSING VALUES (SUBSCRIPTIONS) ===
+subscription_id         0
+account_id              0
+start_date              0
+end_date             4514
+plan_tier               0
+seats                   0
+mrr_amount              0
+arr_amount              0
+is_trial                0
+upgrade_flag            0
+downgrade_flag          0
+churn_flag              0
+billing_frequency       0
+auto_renew_flag         0
+dtype: int64
+
+=== DUPLICATES ===
+Exact duplicate rows in subscriptions: 0
+Duplicate subscription_id: 0
+
+=== ACCOUNT CHECK ===
+Unique account_id in subscriptions: 500
+Unique account_id in accounts: 500
+Duplicate account_id in accounts: 0
+
+=== UPGRADE & CHURN FLAGS CHECK ===
+
+upgrade_flag raw value counts:
+upgrade_flag
+False    4471
+True      529
+Name: count, dtype: int64
+
+churn_flag raw value counts:
+churn_flag
+False    4514
+True      486
+Name: count, dtype: int64
+
+downgrade_flag raw value counts:
+downgrade_flag
+False    4782
+True      218
+Name: count, dtype: int64
+
+is_trial raw value counts:
+is_trial
+False    4222
+True      778
+Name: count, dtype: int64
+
+=== DATE CHECK ===
+
+start_date:
+count                          5000
+mean     2024-07-14 01:49:43.680000
+min             2023-01-09 00:00:00
+25%             2024-04-17 18:00:00
+50%             2024-09-01 00:00:00
+75%             2024-11-17 00:00:00
+max             2024-12-31 00:00:00
+Name: start_date, dtype: object
+Null/invalid start_date count: 0
+
+end_date:
+count                           486
+mean     2024-09-29 09:14:04.444444
+min             2023-04-05 00:00:00
+25%             2024-08-19 12:00:00
+50%             2024-11-10 12:00:00
+75%             2024-12-18 18:00:00
+max             2024-12-31 00:00:00
+Name: end_date, dtype: object
+Null/invalid end_date count: 4514
+
+Rows where end_date < start_date: 0
+
+=== MRR CHECK ===
+count     5000.000000
+mean      2267.749400
+std       3421.375348
+min          0.000000
+25%        285.000000
+50%        931.000000
+75%       2786.000000
+max      33830.000000
+Name: mrr_amount, dtype: float64
+Null/invalid MRR count: 0
+Negative MRR count: 0
+Zero MRR count: 778
+
+=== CUSTOMER-LEVEL UPGRADE & CHURN COUNTS ===
+Total unique accounts: 500
+Accounts with at least one upgrade (upgrade_flag == True): 307
+Accounts with NO upgrade: 193
+Accounts with at least one churn (churn_flag == True): 312
+Accounts with BOTH upgrade_flag == True and churn_flag == True: 194
+##################################################
+LogisticRegression | ROC-AUC: 0.4883 | PR-AUC: 0.5486 | F1: 0.5225
+RandomForest       | ROC-AUC: 0.4888 | PR-AUC: 0.5385 | F1: 0.5301
+GradientBoosting   | ROC-AUC: 0.4666 | PR-AUC: 0.5465 | F1: 0.5010
+
+Top 10 accounts by At-Risk MRR:
+account_id      industry first_plan  total_mrr  risk_score  at_risk_mrr  target_31_180
+  A-5b1bcd      DevTools      Basic     133298       0.586    78158.300              0
+  A-4814a3 Cybersecurity        Pro      87957       0.848    74581.940              1
+  A-5a215a        EdTech      Basic     130152       0.534    69499.115              0
+  A-30b4ca        EdTech Enterprise      75938       0.789    59881.154              1
+  A-80eeb6 Cybersecurity      Basic      68489       0.834    57128.916              1
+  A-d4e0d4       FinTech      Basic     138060       0.368    50793.348              1
+  A-09316c       FinTech Enterprise      70000       0.724    50666.116              1
+  A-1f0636        EdTech      Basic      94710       0.415    39313.151              0
+  A-faa28c    HealthTech Enterprise      58404       0.665    38825.769              1
+  A-2d1036       FinTech Enterprise      64653       0.599    38737.439              1
+##################################################
+=== DATASET SHAPE ===
+Accounts: (500, 10)
+Subscriptions: (5000, 14)
+Feature Usage: (25000, 8)
+Churn Events: (600, 9)
+Support Tickets: (2000, 9)
+Model Dataset: (403, 8)
+
+=== DUPLICATE CHECK ===
+Duplicate account IDs: 0
+
+=== MISSING VALUES ===
+account_id         0
+signup_date        0
+obs_days           0
+churn_date       142
+days_to_churn    142
+churn_31_180       0
+total_usage        0
+active_days        0
+dtype: int64
+
+=== TARGET DISTRIBUTION ===
+churn_31_180
+0    240
+1    163
+Name: count, dtype: int64
+
+Target Percentage:
+churn_31_180
+0    59.55
+1    40.45
+Name: proportion, dtype: float64
+
+=== OBSERVATION & DAYS TO CHURN ===
+obs_days describe:
+ count    403.00
+mean     374.69
+std      202.67
+min       33.00
+25%      196.50
+50%      376.00
+75%      557.50
+max      729.00
+Name: obs_days, dtype: float64
+Right-censored (obs_days < 180 and churn_31_180 == 0): 43
+
+days_to_churn describe:
+ count    261.00
+mean     174.64
+std      138.90
+min       31.00
+25%       66.00
+50%      125.00
+75%      253.00
+max      608.00
+Name: days_to_churn, dtype: float64
+
+=== USAGE FEATURES ===
+       total_usage  active_days
+count       403.00       403.00
+mean          2.11         2.04
+std           1.53         1.45
+min           0.00         0.00
+25%           1.00         1.00
+50%           2.00         2.00
+75%           3.00         3.00
+max           8.00         8.00
+
+=== INVALID VALUES ===
+Negative usage: 0
+Negative active days: 0
+
+=== MODEL PERFORMANCE ===
+ROC-AUC: 0.5199
+
+[4] AUC=0.520  95%CI=[0.395,0.647]  permutation p=0.381  -> NO SIGNAL - do not publish a risk list
+PR-AUC: 0.4261
+              precision    recall  f1-score   support
+
+           0       0.61      0.77      0.68        48
+           1       0.45      0.27      0.34        33
+
+    accuracy                           0.57        81
+   macro avg       0.53      0.52      0.51        81
+weighted avg       0.54      0.57      0.54        81
+
+##################################################
+question 4
+
+=== SUPPORT KPIs ===
+Valid tickets: 1610
+Average response (minutes): 88.22111801242237
+Average resolution (hours): 36.03105590062112
+Escalation rate (%): 4.409937888198757
+
+=== CFO FINANCIAL SUMMARY ===
+Snapshot MRR of accounts with >=1 churn event (NOT lost MRR: true 12M lost MRR is in the GRR table): 7,139,868.00
+Churn-Account MRR with Support Tickets: 6,674,889.00
+Slow Response Churn-Account MRR: 3,557,392.00
+Slow Response Active MRR Exposure: 1,432,803.00
+
+=== FAST VS SLOW RESPONSE ===
+Response threshold: 88.33333333333333 minutes
+response_speed  accounts_count  churned_accounts  churn_rate_pct  total_mrr  avg_response_minutes  lost_mrr
+ Fast Response             234               158           67.52    4651183                 62.76   3117497
+ Slow Response             233               164           70.39    4990195                114.34   3557392
+##################################################
+=== TICKET-LEVEL CSAT ===
+Total Tickets: 1610
+Missing CSAT: 661
+Available CSAT: 949
+Missing Percentage: 41.06%
+
+=== ACCOUNT-LEVEL CSAT DISTRIBUTION ===
+             accounts_count  accounts_pct
+csat_status                              
+Rated                   421          84.2
+Not Rated                46           9.2
+No Tickets               33           6.6
+
+=== FINAL CSAT ACCOUNT COMPARISON ===
+csat_status  accounts_count  churned_accounts  churn_rate_pct  avg_csat  total_mrr  lost_mrr  active_mrr
+      Rated             421               285           67.70      3.97    8772279   5967321     2804958
+  Not Rated              46                37           80.43       NaN     869099    707568      161531
+ No Tickets              33                30           90.91       NaN     518230    464979       53251
+##################################################
+=== 1. TICKET VOLUME, CHURN & CHURN-ACCOUNT MRR BY SEAT TIER ===
+    seat_tier  accounts_count  avg_seats  avg_tickets_per_acc  churned_accounts  churn_rate_pct  total_mrr  lost_mrr
+ (0.999, 5.0]             126       2.84                 3.21                87           69.05    1657528   1130425
+  (5.0, 15.0]             134      10.32                 3.16                96           71.64    2129731   1531261
+ (15.0, 28.0]             116      21.27                 3.27                82           70.69    2184791   1597964
+(28.0, 163.0]             124      48.97                 3.26                87           70.16    4187558   2880218
+
+=== 2. FAST VS SLOW CONTROLLED BY SEAT TIER (FRT Median = 88.33 mins) ===
+    seat_tier response_speed  accounts_count  churned_accounts  churn_rate_pct  avg_frt_mins  total_mrr  lost_mrr
+ (0.999, 5.0]  Fast Response              59                39           66.10         61.19     830463    539586
+ (0.999, 5.0]  Slow Response              55                38           69.09        108.13     707441    502572
+  (5.0, 15.0]  Fast Response              66                46           69.70         65.78    1068702    757309
+  (5.0, 15.0]  Slow Response              63                45           71.43        118.23    1021525    734448
+ (15.0, 28.0]  Fast Response              53                33           62.26         59.65     951907    592500
+ (15.0, 28.0]  Slow Response              57                43           75.44        115.73    1128243    900823
+(28.0, 163.0]  Fast Response              56                40           71.43         63.80    1800111   1228102
+(28.0, 163.0]  Slow Response              58                38           65.52        114.64    2132986   1419549
+
+=== 3. CHURN RATE GAP (SLOW - FAST) WITHIN EACH SEAT TIER ===
+response_speed  Fast Response  Slow Response  churn_gap_slow_minus_fast_pp
+seat_tier                                                                 
+(0.999, 5.0]            66.10          69.09                          2.99
+(5.0, 15.0]             69.70          71.43                          1.73
+(15.0, 28.0]            62.26          75.44                         13.17
+(28.0, 163.0]           71.43          65.52                         -5.91
+##################################################
+=== QUESTION 4 FULL AUDIT CHECK ===
+                          check                                                                                                                                                                                                                  value status
+1. Accounts & Pre-Churn Tickets                                                                                                                                                                             Accounts=500/500 | Valid Tickets=1610/2000   PASS
+                2. Support KPIs                                                                                                                                                                                    FRT=88.22m | Res=36.03h | Esc=4.41%   PASS
+      3. Fast vs Slow & CFO MRR                                                                                                                                             Fast=67.52% vs Slow=70.39% | ChurnAcctMRR=7,139,868 | SlowActive=1,432,803   PASS
+        4. Missing CSAT & Churn                                                                                                                                               Missing=661 (41.06%) | Rated=67.70% | NotRated=80.43% | NoTickets=90.91%   PASS
+               5. Seats Control TicketSpread=0.11 | Gaps(Slow-Fast)={Interval(0.999, 5.0, closed='right'): 2.99, Interval(5.0, 15.0, closed='right'): 1.73, Interval(15.0, 28.0, closed='right'): 13.17, Interval(28.0, 163.0, closed='right'): -5.91}   PASS
+##################################################
+=== 1. DECLARED REASON VS 60-DAY PRE-CHURN BEHAVIOR ===
+reason_code  churned_accounts  avg_usage_60d  avg_usage_delta_30d  avg_errors_60d  avg_tickets_60d  pct_dg_60d  avg_refund_usd  lost_mrr
+     budget                64          39.75                 0.53            2.67             0.42       10.94            9.89   1236968
+ competitor                50          40.22                 5.06            2.54             0.20        6.00           15.54   1177836
+   features                65          46.23                 1.31            2.55             0.31       10.77           21.19   1332849
+    pricing                55          42.22                 0.55            2.76             0.33       20.00           10.93   1029415
+    support                62          43.03                 1.16            2.02             0.34        3.23           10.94   1271555
+    unknown                56          41.27                 1.48            2.39             0.41       12.50           13.32   1091245
+
+=== 2. DOWNGRADE ROLE (ALL ACCOUNTS) ===
+ had_downgrade  accounts  churned_accounts  churn_rate_pct  avg_mrr  lost_mrr
+         False       323               222           68.73 19368.55   4271384
+          True       177               130           73.45 22054.05   2868484
+Pre-churn downgrades (days_before_churn >= 0): median=41.0d | within 60d=63.1%
+
+=== 3. CHURN-ACCOUNT MRR BY TRUE REASON ===
+                      true_reason  churned_accounts  lost_mrr  total_refund_usd  avg_usage_60d  avg_errors_60d  avg_tickets_60d  pct_dg_60d  lost_mrr_share_pct
+        Usage Drop & Low Adoption               152   3275810           1888.27          35.83            1.97             0.24        3.95               45.88
+       Support & Product Friction               113   2276245            908.87          51.15            3.62             0.64        2.65               31.88
+Price, Downgrade & Value Pressure                80   1460104           2016.07          42.18            1.94             0.12       35.00               20.45
+                          unknown                 4    115827              0.00          47.75            2.00             0.00        0.00                1.62
+                          pricing                 3     11882              0.00          23.33            1.33             0.00        0.00                0.17
+
+=== 4. HYPOTHETICAL RETENTION BUDGET & RECOVERY SCENARIOS (10% / 20% / 30%) ===
+Assumptions -> Budget = 10% of Churn-Account MRR (713,986.80) | Proportional Allocation | Recovery: 10%, 20%, 30%
+                      true_reason  lost_mrr  lost_mrr_share_pct  allocated_budget  recovered_mrr_10pct  recovered_mrr_20pct  recovered_mrr_30pct
+        Usage Drop & Low Adoption   3275810               45.88          327581.0             327581.0             655162.0             982743.0
+       Support & Product Friction   2276245               31.88          227624.5             227624.5             455249.0             682873.5
+Price, Downgrade & Value Pressure   1460104               20.45          146010.4             146010.4             292020.8             438031.2
+                          unknown    115827                1.62           11582.7              11582.7              23165.4              34748.1
+                          pricing     11882                0.17            1188.2               1188.2               2376.4               3564.6
+##################################################
+=== SANITY CHECK 1: ACCOUNT & CHURN-ACCOUNT MRR RECONCILIATION ===
+Unique churned accounts -> first_churn: 352 | churn_df: 352 | diff: 0
+Total Churn-Account MRR -> churn_df: 7,139,868.00 | true_tbl: 7,139,868.00 | diff: 0.00
+Sum of Churn-Account MRR Share (%): 100.00%
+
+=== SANITY CHECK 2: RETENTION BUDGET & RECOVERY RECONCILIATION ===
+Allocated budget sum: 713,986.80 | Expected (10% of Churn-Account MRR): 713,986.80 | diff: 0.00
+Recovered MRR sums -> 10%: 713,986.80 | 20%: 1,427,973.60 | 30%: 2,141,960.40
+
+=== SANITY CHECK 3: BEHAVIORAL WINDOW & DATA CONSTRAINTS ===
+Tickets 60d days_before_churn range: [0, 60]
+Usage 60d days_before_churn range: [0, 60]
+Any negative MRR in churn_df? False
+Any null true_reason? False
+Refund column used: refund_amount_usd (total=$4,813.21) | No discount column assumed.
+##################################################
+=== M1: BETA ADOPTION RATE (%) BY plan_tier ===
+ plan_tier  accounts  beta_adoption_pct  retention_pct
+Enterprise       154              93.51          24.03
+     Basic       168              93.45          23.81
+       Pro       178              92.13          20.22
+
+=== M2: MEDIAN SEATS & TENURE (BETA VS NON-BETA) ===
+ used_beta  accounts  median_seats  median_tenure_days  raw_retention_pct
+     False        35          18.0                72.0              14.29
+      True       465          15.0               121.0              23.23
+
+=== M3: BETA USAGE INTENSITY & ERROR RATE (%) ===
+                               metric  value
+Avg Beta Usage Count (all beta users)  44.51
+ Median Beta Share of Total Usage (%)  10.18
+                  Beta Error Rate (%)   6.03
+              Non-Beta Error Rate (%)   5.77
+
+=== M4: SEGMENTED RETENTION RATE (%) — QUALITY VS BASELINE ===
+                     quality_segment  accounts  retention_pct  avg_beta_usage  avg_beta_error_rate_pct
+ Beta - High Error Rate (Trust Burn)       231          24.68           45.74                    10.59
+Beta - Low/Zero Error Rate (Loyalty)       234          21.79           43.28                     1.53
+                 Non-Beta (Baseline)        35          14.29            0.00                      NaN
+
+=== M5 & M6: RAW LIFT VS ADJUSTED LIFT (95% CI, PERCENTAGE POINTS) ===
+                                            metric  lift_pp  ci_95_low_pp  ci_95_high_pp
+          M5: Raw Retention Lift (Beta - Non-Beta)     8.94           NaN            NaN
+    M6a: Stratified ATT (plan_tier, seats, tenure)     1.94         -3.63           5.62
+M6b: Propensity IPW ATE (plan_tier, seats, tenure)     6.72         -8.23          19.69
+
+=== M7: SUBGROUP RETENTION LIFT BY plan_tier (PERCENTAGE POINTS) ===
+ plan_tier  accounts  beta_users  beta_ret_pct  non_beta_ret_pct  subgroup_lift_pp
+     Basic       168         157         23.57             27.27             -3.71
+Enterprise       154         144         25.00             10.00             15.00
+       Pro       178         164         21.34              7.14             14.20
+=== EXTRA CHECK A: SUBGROUP LIFT BY TENURE (ABOVE VS BELOW MEDIAN) ===
+Longer Tenure (>= Median)    | n=250 | beta_n=236 | non_beta_n=14 | lift_pp=+5.33
+Shorter Tenure (< Median)    | n=250 | beta_n=229 | non_beta_n=21 | lift_pp=+7.47
+
+=== EXTRA CHECK B: EFFECTIVE SAMPLE SIZE (ESS) AFTER IPW ===
+Total accounts: 500 | Non-Beta accounts: 35 | IPW Effective Sample Size (ESS): 495.0
+##################################################
+=== ROBUSTNESS CHECK 1: ACTIVE USERS ONLY (total_usage > 0) ===
+used_beta=False | n= 35 | retention=14.29% | median_usage= 125.0 | median_tenure= 72.0
+used_beta=True  | n=465 | retention=23.23% | median_usage= 406.0 | median_tenure=121.0
+Active-only raw retention lift: +8.94 pp
+
+=== ROBUSTNESS CHECK 2: IPW WEIGHTS & TRIMMED ATE ===
+IPW weights -> min=0.60, median=1.00, p95=1.03, max=2.52
+Trimmed IPW ATE (2%-98% ps overlap): +4.93 pp (kept 480/500 accounts)
+
+=== ROBUSTNESS CHECK 3: ERROR RATE SENSITIVITY (ZERO VS POSITIVE VS TOP 25%) ===
+
+-- Split by err_rule_zero --
+  err_rule_zero  accounts  retention_pct  avg_beta_usage  avg_tenure_days
+Any Error (>0%)       345          25.80           50.09           186.54
+Zero Error (0%)       120          15.83           28.44           180.52
+
+-- Split by err_rule_top25 --
+         err_rule_top25  accounts  retention_pct  avg_beta_usage  avg_tenure_days
+    Below Top 25% Error       344          22.67           47.46           194.41
+Top 25% Error (>=8.33%)       121          24.79           36.11           158.19
+
+=== ROBUSTNESS CHECK 4: TOP BETA FEATURES BY ERROR RATE & USAGE ===
+feature_name  accounts  total_beta_usage  total_beta_errors  beta_error_rate_pct
+  feature_25        37               356                 35                 9.83
+  feature_28        41               385                 36                 9.35
+  feature_38        57               589                 48                 8.15
+  feature_18        46               510                 40                 7.84
+  feature_26        49               518                 40                 7.72
+   feature_5        35               402                 30                 7.46
+  feature_27        51               539                 40                 7.42
+  feature_21        48               511                 37                 7.24
+  feature_24        51               527                 37                 7.02
+  feature_16        34               366                 25                 6.83
+##################################################
+=== CHANNEL FUNNEL, TIME-TO-CONVERT, 12M LTV & MAX CAC (3:1) ===
+referral_source  accounts  trial_accounts  trial_to_paid_accts  paid_total_accts  trial_to_paid_pct  all_to_paid_pct  median_ttc_days  mean_ttc_days  ltv_12m_per_acc  ltv_12m_per_paid  max_cac_3to1_X
+            ads        98              85                   85                98              100.0            100.0              0.0            5.3         13282.93          13282.93         4427.64
+        partner        89              74                   74                89              100.0            100.0              0.0            9.5         12270.46          12270.46         4090.15
+          other       103              85                   85               103              100.0            100.0              0.0           16.7         10555.25          10555.25         3518.42
+        organic       114              83                   83               114              100.0            100.0              0.0            6.7         10433.67          10433.67         3477.89
+          event        96              76                   76                96              100.0            100.0              0.0           12.8         10171.84          10171.84         3390.61
+
+=== CAC CUT DECISION TABLE ===
+channel_Y  max_cac_X_3to1  trial_to_paid_pct  median_ttc_days  ltv_12m_per_acc                                        cut_rule
+      ads         4427.64              100.0              0.0         13282.93     If actual CAC > 4427.64 in ads, cut channel
+  partner         4090.15              100.0              0.0         12270.46 If actual CAC > 4090.15 in partner, cut channel
+    other         3518.42              100.0              0.0         10555.25   If actual CAC > 3518.42 in other, cut channel
+  organic         3477.89              100.0              0.0         10433.67 If actual CAC > 3477.89 in organic, cut channel
+    event         3390.61              100.0              0.0         10171.84   If actual CAC > 3390.61 in event, cut channel
+                 count       mean        std  min  25%  50%  75%   90%    max
+referral_source                                                              
+ads               85.0   5.270588  18.463857  0.0  0.0  0.0  0.0  10.8  117.0
+event             76.0  12.842105  37.793845  0.0  0.0  0.0  0.0  33.0  206.0
+organic           83.0   6.734940  20.447484  0.0  0.0  0.0  1.0  19.6  133.0
+other             85.0  16.658824  59.724078  0.0  0.0  0.0  0.0  44.8  469.0
+partner           74.0   9.527027  22.299470  0.0  0.0  0.0  0.0  44.8  105.0
+
+12M LTV summary:
+                 count          mean  ...           75%            max
+referral_source                       ...                             
+ads               98.0  13282.925162  ...  20448.600000   80420.571429
+event             96.0  10171.842400  ...  15338.540548   45540.000000
+organic          114.0  10433.672839  ...  15501.909980   99856.114286
+other            103.0  10555.251005  ...  14991.000000  102389.636008
+partner           89.0  12270.459921  ...  17141.006654  103532.301370
+
+[5 rows x 8 columns]
+##################################################
+=== CHECK 1: 12M LTV & MAX CAC (3:1) — MEAN VS MEDIAN VS P95-CAPPED ===
+referral_source  mean_ltv_12m  median_ltv_12m  p95_capped_ltv_12m  max_cac_mean_3to1  max_cac_median_3to1  max_cac_p95cap_3to1
+            ads      13282.93         7726.61            12576.36            4427.64              2575.54              4192.12
+        partner      12270.46         6819.51            11384.77            4090.15              2273.17              3794.92
+          other      10555.25         5867.10             9474.67            3518.42              1955.70              3158.22
+        organic      10433.67         4666.47             9646.63            3477.89              1555.49              3215.54
+          event      10171.84         6050.45             9819.11            3390.61              2016.82              3273.04
+
+=== CHECK 2: SUBSCRIPTION COUNT, OVERLAP & POST-CHURN DATES ===
+Paid subs per account -> min: 2 median: 10.0 max: 19
+Accounts with paid_start_date > churn_date: 63
+Subscriptions with end_date < start_date: 0
+Max active_days_12m in df: 365.0
+
+=== CHECK 3: TIME-TO-CONVERT SENSITIVITY (TTC > 0 DAYS & SIGNUP ANCHOR) ===
+                 n_pos_ttc  mean_pos_ttc  median_pos_ttc  p90_pos_ttc
+referral_source                                                      
+ads                     13          34.5            19.0         80.6
+event                   17          57.4            31.0        144.4
+organic                 22          25.4            11.5         70.3
+other                   18          78.7            44.0        158.6
+partner                 16          44.1            44.0         69.5
+
+TTC from signup_date (converted accounts):
+                 mean_signup_ttc  median_signup_ttc  p90_signup_ttc
+referral_source                                                    
+ads                         37.1               19.0            94.0
+event                       46.8               24.0           140.0
+organic                     37.5               15.0           102.4
+other                       47.5               22.0           114.8
+partner                     38.7               19.0           100.8
+
+=== CHECK 4: DIRECT PAID VS TRIAL-TO-PAID BREAKDOWN ===
+referral_source  accounts  started_trial  trial_to_paid  trial_to_paid_pct  direct_paid_no_trial  direct_paid_pct
+            ads        98             85             85              100.0                    13            13.27
+          event        96             76             76              100.0                    20            20.83
+        organic       114             83             83              100.0                    31            27.19
+          other       103             85             85              100.0                    18            17.48
+        partner        89             74             74              100.0                    15            16.85
+##################################################
+Censoring Date (Max Date in Dataset): 2024-12-31
+
+=== MONTHLY SIGNUP COHORT RETENTION MATRIX (30 / 60 / 90 DAYS, STRICT RIGHT-CENSORED) ===
+cohort_month  cohort_size  days_since_cohort_end  ret_30d_pct status_30d  ret_60d_pct status_60d  ret_90d_pct status_90d
+     2023-01           17                    700        94.12   Complete        94.12   Complete        88.24   Complete
+     2023-02           18                    672        94.44   Complete        88.89   Complete        83.33   Complete
+     2023-03           20                    641        85.00   Complete        85.00   Complete        75.00   Complete
+     2023-04           15                    611        93.33   Complete        86.67   Complete        80.00   Complete
+     2023-05           26                    580       100.00   Complete       100.00   Complete        88.46   Complete
+     2023-06           13                    550       100.00   Complete        92.31   Complete        92.31   Complete
+     2023-07           14                    519        85.71   Complete        85.71   Complete        85.71   Complete
+     2023-08           16                    488       100.00   Complete        93.75   Complete        93.75   Complete
+     2023-09           23                    458        91.30   Complete        86.96   Complete        78.26   Complete
+     2023-10           20                    427        90.00   Complete        90.00   Complete        80.00   Complete
+     2023-11           25                    397        96.00   Complete        76.00   Complete        76.00   Complete
+     2023-12           20                    366        80.00   Complete        75.00   Complete        65.00   Complete
+     2024-01           16                    335        93.75   Complete        87.50   Complete        81.25   Complete
+     2024-02           13                    306        92.31   Complete        92.31   Complete        69.23   Complete
+     2024-03           27                    275        77.78   Complete        62.96   Complete        62.96   Complete
+     2024-04           22                    245        81.82   Complete        68.18   Complete        59.09   Complete
+     2024-05           22                    214        81.82   Complete        54.55   Complete        50.00   Complete
+     2024-06           21                    184        80.95   Complete        66.67   Complete        52.38   Complete
+     2024-07           26                    153        84.62   Complete        76.92   Complete        57.69   Complete
+     2024-08           21                    122        76.19   Complete        57.14   Complete        47.62   Complete
+     2024-09           25                     92        52.00   Complete        36.00   Complete        20.00   Complete
+     2024-10           31                     61        80.65   Complete        41.94   Complete          NaN   Censored
+     2024-11           32                     31        53.12   Complete          NaN   Censored          NaN   Censored
+     2024-12           17                      0          NaN   Censored          NaN   Censored          NaN   Censored
+
+=== COHORT RETENTION TREND SUMMARY (COMPLETED COHORTS ONLY) ===
+Horizon 30d -> Full Cohorts: 23 (up to 2024-11), First-3 Avg: 91.19%, Last-3 Avg: 61.92%, Slope: -1.36 pp/mo, Spearman r: -0.766
+Horizon 60d -> Full Cohorts: 22 (up to 2024-10), First-3 Avg: 89.34%, Last-3 Avg: 45.03%, Slope: -2.22 pp/mo, Spearman r: -0.769
+Horizon 90d -> Full Cohorts: 21 (up to 2024-09), First-3 Avg: 82.19%, Last-3 Avg: 41.77%, Slope: -2.48 pp/mo, Spearman r: -0.837
+
+=== NATURAL REACTIVATION SUMMARY (is_reactivation == True) ===
+Total Churned Accounts: 352
+Naturally Reactivated Accounts (is_reactivation=True): 55 (15.62%)
+Reactivation Events Count: 61 | Events with Prior Churn Date: 35
+Days from Prior Churn to Reactivation -> Median: 45.0 days | Mean: 104.9 days
+Post-Reactivation 12M LTV -> Mean: 8446.64 | Median: 5921.62
+
+=== WIN-BACK CAMPAIGN BREAK-EVEN TABLE (PER TARGETED CHURNED ACCOUNT) ===
+ incremental_lift_pct  post_react_ltv_mean  breakeven_cost_per_target_1to1_mean  max_cost_per_target_3to1_mean  breakeven_cost_per_target_1to1_med
+                  5.0              8446.64                               422.33                         140.78                              296.08
+                 10.0              8446.64                               844.66                         281.55                              592.16
+                 15.0              8446.64                              1267.00                         422.33                              888.24
+                 20.0              8446.64                              1689.33                         563.11                             1184.32
+                 25.0              8446.64                              2111.66                         703.89                             1480.41
+##################################################
+Censoring Date: 2024-12-31
+
+=== POST-CHECK 1: CENSORING & COHORT COMPLETENESS INTEGRITY ===
+Any date > censoring_date in accounts.signup_date: 0
+Any date > censoring_date in subscriptions.start_date: 0
+Any date > censoring_date in churn_events.churn_date: 0
+Horizon 30d -> Complete nulls: 0 | Censored non-nulls: 0 | Out-of-range [0,100]: 0
+Horizon 60d -> Complete nulls: 0 | Censored non-nulls: 0 | Out-of-range [0,100]: 0
+Horizon 90d -> Complete nulls: 0 | Censored non-nulls: 0 | Out-of-range [0,100]: 0
+
+=== POST-CHECK 2: SUBSCRIPTION SPAN VS CHURN-BASED RETENTION ===
+Horizon 30d -> Eligible Accts: 483 | Churn Ret: 83.64% | Sub-span Ret: 66.46% | Discrepancies: 213
+Horizon 60d -> Eligible Accts: 451 | Churn Ret: 74.72% | Sub-span Ret: 79.38% | Discrepancies: 185
+Horizon 90d -> Eligible Accts: 420 | Churn Ret: 68.81% | Sub-span Ret: 87.38% | Discrepancies: 160
+
+=== POST-CHECK 3: TREND BY YEAR (2023 VS 2024) ===
+Horizon 30d | 2023 (n=12): Mean=92.49%, Min=80.00%, Max=100.00%, Slope=-0.46 pp/mo
+Horizon 30d | 2024 (n=11): Mean=77.73%, Min=52.00%, Max=93.75%, Slope=-3.05 pp/mo
+Horizon 60d | 2023 (n=12): Mean=87.87%, Min=75.00%, Max=100.00%, Slope=-1.10 pp/mo
+Horizon 60d | 2024 (n=10): Mean=64.42%, Min=36.00%, Max=92.31%, Slope=-4.82 pp/mo
+Horizon 90d | 2023 (n=12): Mean=82.17%, Min=65.00%, Max=93.75%, Slope=-1.00 pp/mo
+Horizon 90d | 2024 (n=9): Mean=55.58%, Min=20.00%, Max=81.25%, Slope=-5.45 pp/mo
+
+=== POST-CHECK 4: REACTIVATION & POST-REACTIVATION LTV SANITY ===
+Orphan reactivated accounts (not in churn_events): 0
+Reactivation rows with prior churn: 35 | without prior churn: 26
+Negative gap days count: 0 | Negative post_ltv_12m count: 0
+Gap days percentiles [0, 25, 50, 75, 90, 100]:
+[  2.   23.   45.  124.  312.6 524. ]
+
+Post-reactivation tenure (days, capped 365):
+count     49.0
+mean     135.3
+std      115.9
+min        0.0
+25%       38.0
+50%      106.0
+75%      218.0
+max      365.0
+
+Post-reactivation 12M LTV summary:
+count       49.00
+mean      8446.64
+std       8039.10
+min          0.00
+25%       1518.29
+50%       5921.62
+75%      13003.73
+90%      18928.42
+max      33240.00
+##################################################
+Export finished into: C:\Users\OVER CLOCK\Downloads\project 2 data_analysis\powerbi_exports
+ - pbi_accounts.csv: rows=500, cols=11
+ - pbi_churn_events.csv: rows=600, cols=9
+ - pbi_feature_usage.csv: rows=25000, cols=8
+ - pbi_subscriptions.csv: rows=5000, cols=15
+ - pbi_support_tickets.csv: rows=2000, cols=9
+
+[3] Trial -> paid within 90d. Cohort = accounts whose FIRST subscription is a trial (n=89); overall 87.6%
+referral_source  trial_cohort  converted_90  conv_%     CI95  median_ttc_days
+            ads            13            12    92.3 [67, 99]             15.5
+          event            18            14    77.8 [55, 91]             21.0
+        organic            22            21    95.5 [78, 99]              9.0
+          other            19            15    78.9 [57, 91]             33.0
+        partner            17            16    94.1 [73, 99]             41.5
+
+[6] Calendar-quarter churn hazard (if this rises for EVERY cohort, 'newer cohorts are worse' is a time effect):
+quarter  accounts_existing  churn_events  accounts_churned  churned_per_100_accounts
+ 2023Q1                 55             6                 6                      10.9
+ 2023Q2                109            11                11                      10.1
+ 2023Q3                162            19                17                      10.5
+ 2023Q4                227            37                36                      15.9
+ 2024Q1                283            54                50                      17.7
+ 2024Q2                348            92                77                      22.1
+ 2024Q3                420           130               107                      25.5
+ 2024Q4                500           251               180                      36.0

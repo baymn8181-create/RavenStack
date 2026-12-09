@@ -1,0 +1,4 @@
+plan_tier,accounts,MRR_start,MRR_churned,GRR_%,GRR_CI,NRR_proxy_%,read_it?
+Basic,57,425042,11495,97.3,"[93.8, 99.8]",122.0,yes
+Enterprise,64,340581,44693,86.9,"[79.1, 93.6]",117.2,yes
+Pro,69,496490,37370,92.5,"[87.3, 96.3]",116.7,yes
