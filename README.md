@@ -116,7 +116,7 @@ Challenges found:
 
 ## 7. Power BI Dashboard
 
-- **Download Interactive Dashboard (.pbix):** [Download from Releases](https://github.com/baymn8181-create/Raven-Stack/releases/latest)
+- **Interactive Dashboard (.pbix):** Available directly in this repository (download the `.pbix` file and open with Power BI Desktop).
 
 ### Page 1 — Executive Overview
 ![Page 1](raven1.png)
